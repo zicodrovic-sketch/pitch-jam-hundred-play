@@ -2,10 +2,10 @@
 """The Hundred-Play Pitch Jam — writes one original 4-line game pitch to /output/entry.txt."""
 import os
 
-PITCH = """Borrowed Echo
-You solve a room by recording sounds and making them happen again in the wrong places.
-In 30 seconds, record a kettle's whistle, play it near a sleeping guard, and slip through the opened door.
-Room layouts, sound-reactive objects, and recording limits recombine; players return to find a clean escape using fewer echoes."""
+PITCH = """The Last Receipt
+Turning a shop's absurd receipts into evidence makes every checkout a mystery you can actually solve.
+In the first 30 seconds, inspect three receipts, spot that one lists a melon bought before the shop opened, and pin it to a customer's timeline.
+New customers, item lists, and misleading clues change each case, while nailing an optional deduction unlocks a harder case with a thinner paper trail."""
 
 def main():
     lines = PITCH.split("\n")
